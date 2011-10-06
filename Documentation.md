@@ -1,6 +1,6 @@
 ## Content
 
-* [Tutorial](wiki/tutorial)
+* [Tutorial](wiki/Tutorial)
 * [Tales](wiki/tales)
 * [Form](wiki/form)
 * [Table](wiki/table)
