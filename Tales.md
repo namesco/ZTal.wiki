@@ -1,9 +1,9 @@
 ## Content
 
 * [Generic](generic-tales)
-* [Array](array_tales)
-* [Form](form_tales)
-* [Translation](translation_tales)
+* [Array](array-tales)
+* [Form](form-tales)
+* [Translation](translation-tales)
 
 ## Overview
 
