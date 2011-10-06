@@ -1,9 +1,9 @@
 ## Content
 
-* [Tutorial](wiki/Tutorial)
-* [Tales](wiki/tales)
-* [Form](wiki/form)
-* [Table](wiki/table)
+* [Tutorial](Tutorial)
+* [Tales](tales)
+* [Form](form)
+* [Table](table)
 
 # Overview
 
