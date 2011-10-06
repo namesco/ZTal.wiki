@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 Included in the ZTal package is an example website that demonstrates a number of the capabilities of ZTal. The example site is found in the ‘example’ folder within the ZTal package and has the following basic structure:
 
