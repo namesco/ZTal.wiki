@@ -1,4 +1,9 @@
-Welcome to ZTal.
+## Contents
+
+* Installation
+* Documentation
+
+# Welcome to ZTal.
 
 ZTal is an open source project to replace the View and Form capabilities of [Zend Framework](http://framework.zend.com/) with the [PHPTAL](http://phptal.org/) templating engine.
 
