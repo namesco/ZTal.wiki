@@ -23,7 +23,8 @@ In order to load ZTal into a Zend Framework application you need to add some cod
 
 Taking a look first at the Bootstrap.php file, here is an example function that will load and configure ZTal based on options in the application configuration file:
 
-```php
+```
+<?php
 protected function _initZtal()
 {
 	//configure an autoload prefix for Ztal
@@ -32,7 +33,9 @@ protected function _initZtal()
 	//register the Ztal plugin
 	$plugin = new Ztal_Controller_Plugin_Ztal($this->getOption('ztal'));
 	Zend_Controller_Front::getInstance()->registerPlugin($plugin);
-}```
+}
+?>
+```
 
 The function first registers a ‘Ztal’ namespace with the standard autoloader before then creating and registering the Ztal plugin. When created, the plugin is passed settings from the application.[xml|ini] file loaded by the bootstrap within the ‘ztal’ section. If you didn’t wish to pass in a configuration from the settings file you could supply any Zend_Config or array instance with the settings you wish.
 
@@ -110,5 +113,6 @@ Both Zend Framework and PHPTAL support translation but do so in different ways. 
 
 When Ztal finds a translation instance in the registry it will configure itself with translation support. At this point, the i18n namespace in PHPTAL is available and can be used as documented on the PHPTAL website. In addition to the normal i18n support in Zend and PHPTAL, Ztal’s form macros will translate all labels, including select options. When highlighting of failed translations is turned on in the settings, all translation keys that cannot be found will be shown with a prepended ‘**’ to make it clear which keys are missing from the translation dictionary.
 
-Where next?
+## Where next?
+
 The example only scratches the surface of what can be done with Ztal. We are busy writing documentation as fast as we can to provide a full breakdown of the facilities available but until we are done the best place to look is the Ztal source code itself. The source code should be found within the Ztal directory in the PEAR directory on your system and all the source is fully PHPDoc documented. We should also be in the #ztal irc channel on freenode during normal UK working hours.
