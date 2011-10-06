@@ -1,7 +1,7 @@
 ## Contents
 
-* [Installation](installation)
-* [Documentation](documentation)
+* [Installation](wiki/installation)
+* [Documentation](wiki/documentation)
 
 # Welcome to ZTal.
 
