@@ -1,6 +1,6 @@
 ## Content
 
-* [Tutorial](Tutorial)
+* [Tutorial](tutorial)
 * [Tales](tales)
 * [Form](form)
 * [Table](table)
