@@ -1,3 +1,10 @@
+## Content
+
+* [Ztal_Table_Abstract](table-abstract)
+* [Ztal_Table_Row](table-row)
+* [Ztal_Table_Column](table-column)
+* [Ztal_Table_Paginator](table-paginator)
+
 ## The Table Classes
 
 ZTal provides a set of Table classes that work in a very similar way to the Zend_Form classes for Forms. First there is the Ztal_Table_Abstract class which you will subclass for each table you need (in the same way you would subclass Zend_Form). Alongside this class there are Row, Column and Paginator classes that you may subclass if you have a need to customise how the table classes behave - the Ztal_Table_Column classes being the most often subclassed as they handle the provision of data from a data provider (such as an array or object). Ztal_Table_Column subclasses can be considered similar to Zend_Form_Elements.
