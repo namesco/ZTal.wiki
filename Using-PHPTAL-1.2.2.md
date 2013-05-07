@@ -1,0 +1,1 @@
+The PHPTAL developers have accepted a pull request enabling TALES to be namespaced, but that's not yet released, so in the meantime you'll need to patch your copy of PHPTAL 1.2.2 to use the ZTal TALES and Macros.
