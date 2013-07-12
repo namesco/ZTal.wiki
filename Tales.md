@@ -17,3 +17,5 @@ The ZTal tales are broken down into:
 * Translation - Tales to support translation
 
 Of these, the ones you are likely to use most heavily are the generic tales. If you need plural support in translations or are planning to write your own replacement macros for Forms then the others may be of some use to you.
+
+Please note that some tales in the documentation may not be available in earlier releases of ZTal and may only be available on develop or master until the next release.
