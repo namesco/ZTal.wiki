@@ -133,6 +133,17 @@ Returns boolean true when the first parameter is greater than the second (php `>
 
 ***
 
+### allTrue
+
+Returns boolean true when all parameters are true.
+
+Note that this tale will accept unlimited parameters.
+
+```xml
+<span tal:condition="Ztal_Tales_Generic.allTrue:a,b" />
+```
+
+***
 ### isTrue
 
 Returns the second parameter if the first parameter equates to true
