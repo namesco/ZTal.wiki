@@ -22,7 +22,7 @@ This will work if and only if the view variable that contains the table instance
 
 ### Controlling the styling of sort and page controls
 
-The Table macro provides slots for customising both the sort ascending/descending and next/previous page controls. These work just like normal slots are are defined within the macro use block:
+The Table macro provides slots for customising both the sort ascending/descending and next/previous page controls. These work just like normal slots and are defined within the macro use block:
 
 ```xml
 <tal:block
