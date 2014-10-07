@@ -96,7 +96,7 @@ Specifying which cells use which custom macro is done through the `cellMacroName
 
 Here both the 'accountNumberColumn' column and the 'valueCol' column will have custom macros (the former being in the same file, the latter being in a different file) while any other column in the table will use the default macro.
 
-The custom cell macros have access to the data to be rendered in a var called 'column' as well as access to the row object, in a var called 'row', being used to render the whole row. This means a cell macro can actually render data from any column or, if it needs to, ask the row object for its data source and gather additional data directly.
+The custom cell macros have access to the data to be rendered in a var called 'column' as well as access to the row object, in a var called 'row', being used to render the whole row. This means a cell macro can actually render data from any column or, if it needs to, ask the row object for its data source (using the [getRowDataSource() method](https://github.com/namesco/ZTal/wiki/table-row#getrowdatasource-mixed--void)) and gather additional data directly.
 
 ### Custom Rows and Paginators
 
