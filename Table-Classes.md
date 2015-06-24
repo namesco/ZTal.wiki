@@ -194,7 +194,7 @@ In order to retrieve the current start index and slice size the paginator can be
 $table = new Application_Table_Basic($this->getRequest()->getUserParams());
 
 // Fetch the paginator and query the current page and the number of rows per page
-$pagnator = $table->getPaginator();
+$paginator = $table->getPaginator();
 $paginator->setTotalRowCount(20);
 $pageNumber = $paginator->getCurrentPage();
 $rowsPerPage = $paginator->getRowsPerPage();
