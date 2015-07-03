@@ -97,7 +97,16 @@ Specifying which cells use which custom macro is done through the `cellMacroName
 Here both the 'accountNumberColumn' column and the 'valueCol' column will have custom macros (the former being in the same file, the latter being in a different file) while any other column in the table will use the default macro.
 
 The custom cell macros have access to the data to be rendered in a var called 'column' as well as access to the row object, in a var called 'row', being used to render the whole row. This means a cell macro can actually render data from any column or, if it needs to, ask the row object for its data source (using the [getRowDataSource() method](https://github.com/namesco/ZTal/wiki/table-row#getrowdatasource---mixed)) and gather additional data directly.
-
+```xml
+<td metal:define-macro="myCustomCell" tal:attributes="class string:${columnClass}" >
+   <!-- Create an 'item' variable containing the actual object for the current row -->
+   <tal:block tal:define="item row/getRowDataSource">
+      <!-- Create condition based on 2 object/item properties -->
+      <div tal:condition="php:item.getStartDate() != null AND item.getEndDate() != null"
+        tal:content="column" />
+   </tal:block>
+</td>
+```
 ### Custom Rows and Paginators
 
 It is possible to replace many parts of the default table macro with custom components. The paginator and row macros can be replaced completely and the cell macro can be replaced on a per-column basis.
