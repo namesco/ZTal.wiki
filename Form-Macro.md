@@ -17,7 +17,7 @@ If the var holding the form is not called `form` then it can be defined within t
 
 ### Controlling error display
 
-The form macro will accept a define called `errorMode` that controls where and even if errors from the form instance are displayed. The options are: 'header', 'inline', 'both', 'none'. The default mode is 'header'.
+The form macro will accept a define called `errorDisplayMode` that controls where and even if errors from the form instance are displayed. The options are: 'header', 'inline', 'both', 'none'. The default mode is 'header'.
 
 Furthermore, defines `headerErrorMacro` and `elementErrorMacro` allow for supplying a replacement macro for rendering header and inline errors respectively.
 
