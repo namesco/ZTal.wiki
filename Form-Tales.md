@@ -2,7 +2,7 @@
 
 The Form tales are mainly used within the ZTal form macros to support rendering Zend_Form objects. However, they are available if you wish to replace some or all of the form macros with your own template code.
 
-All the form tales are used in the form `Ztal_Tales_Form.` followed by the name of the tale - see the examples for more info.
+All the form tales are used in the form `Ztal\Tales\Form.` followed by the name of the tale - see the examples for more info.
 
 ***
 
