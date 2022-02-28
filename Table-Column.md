@@ -1,8 +1,8 @@
 ## Ztal Table Column
 
-Ztal_Table_Column_Abstract is an abstract class representing a single column in a table. Ztal_Table_Column_Array and Ztal_Table_Column_Object are concrete subclasses that manage array-based columns and object-based columns respectively. The documentation here is for the Abstract class because neither of the subclasses provide additional functionality.
+Ztal\Table\Column\Abstract is an abstract class representing a single column in a table. Ztal\Table\Column\Array and Ztal\Table\Column\Object are concrete subclasses that manage array-based columns and object-based columns respectively. The documentation here is for the Abstract class because neither of the subclasses provide additional functionality.
 
-Instances of the column classes are usually created while building a table and within the Ztal_Table_Abstract's `_init` method. However, they may be created and appended to a table instance at any time.
+Instances of the column classes are usually created while building a table and within the Ztal\Table\Abstract's `_init` method. However, they may be created and appended to a table instance at any time.
 
 If the data that needs to be tabulated is not in the array or object formats expected, subclassing one of the supplied classes is a recommended option. The majority of the functionality within the Abstract class is very generic so subclassing should only require overriding 2 methods, as described below and as demonstrated in the concrete classed for arrays and objects.
 
