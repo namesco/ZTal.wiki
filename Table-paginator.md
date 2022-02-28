@@ -1,6 +1,6 @@
 ## Ztal Table Paginator
 
-Ztal_Table_Paginator_Abstract and its two concrete subclasses manage the process of tracking the current page, the number of rows to display on a page and the data set that represents these. The Array concrete subclass uses `array_slice` to prepare the data source while the Object concrete subclass relies on a method called `slice` that needs to be present in the Object used as the data source.
+Ztal\Table\Paginator\Abstract and its two concrete subclasses manage the process of tracking the current page, the number of rows to display on a page and the data set that represents these. The Array concrete subclass uses `array_slice` to prepare the data source while the Object concrete subclass relies on a method called `slice` that needs to be present in the Object used as the data source.
 
 In most cases the Array subclass for the paginator should be all you will need because even when the data for each row in a table is an object the set of row data objects is often gathered into an array. However, if a container object is used to manage the individual rows/records then either the Object subclass or a new subclass can be used to interact with that container object.
 
