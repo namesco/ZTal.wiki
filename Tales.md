@@ -2,6 +2,7 @@
 
 * [Generic](generic-tales)
 * [Array](array-tales)
+* [Date](date-tales)
 * [Form](form-tales)
 * [Translation](translation-tales)
 
@@ -13,6 +14,7 @@ The ZTal tales are broken down into:
 
 * Generic - A useful collection of general Tales
 * Array - Array-manipulation Tales
+* Date - Date range comparisons
 * Form - Tales specifically for Zend_Form support
 * Translation - Tales to support translation
 
