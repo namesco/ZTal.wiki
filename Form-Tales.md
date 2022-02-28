@@ -11,7 +11,7 @@ All the form tales are used in the form `Ztal\Tales\Form.` followed by the name 
 Fetch a named attribute from the supplied Zend_Form_Element
 
 ```xml
-<input tal:attributes="maxlength Ztal_Tales_Form.getAttrib:element,attribute" />
+<input tal:attributes="maxlength Ztal\Tales\Form.getAttrib:element,attribute" />
 ```
 
 ***
@@ -21,7 +21,7 @@ Fetch a named attribute from the supplied Zend_Form_Element
 Fetch a named element from the supplied Zend_Form
 
 ```xml
-<tal:block tal:define="element Ztal_Tales_Form.getElement:element,name" />
+<tal:block tal:define="element Ztal\Tales\Form.getElement:element,name" />
 ```
 
 ***
@@ -31,7 +31,7 @@ Fetch a named element from the supplied Zend_Form
 Fetch the errors for a named element from the supplied Zend_Form
 
 ```xml
-<tal:block tal:define="element Ztal_Tales_Form.getErrors:form,elementName" />
+<tal:block tal:define="element Ztal\Tales\Form.getErrors:form,elementName" />
 ```
 
 ***
@@ -41,7 +41,7 @@ Fetch the errors for a named element from the supplied Zend_Form
 Determine the input field type for a Zend_Form_Element
 
 ```xml
-<input tal:attributes="type Ztal_Tales_Form.inputType:element" />
+<input tal:attributes="type Ztal\Tales\Form.inputType:element" />
 ```
 
 ***
@@ -52,7 +52,7 @@ Determine the input field type for a Zend_Form_Element
 Determine whether the current element is actually a display group
 
 ```xml
-<fieldset tal:condition="Ztal_Tales_Form.isDisplayGroup:element"></fieldset>
+<fieldset tal:condition="Ztal\Tales\Form.isDisplayGroup:element"></fieldset>
 ```
 
 ***
@@ -62,7 +62,7 @@ Determine whether the current element is actually a display group
 Determine whether the current element is a standard element such as input or select.
 
 ```xml
-<input tal:condition="Ztal_Tales_Form.isFormElement:element" />
+<input tal:condition="Ztal\Tales\Form.isFormElement:element" />
 ```
 
 ***
@@ -72,7 +72,7 @@ Determine whether the current element is a standard element such as input or sel
 Determine whether the current element is a hidden element.
 
 ```xml
-<input tal:condition="Ztal_Tales_Form.isHiddenElement:element" />
+<input tal:condition="Ztal\Tales\Form.isHiddenElement:element" />
 ```
 
 ***
@@ -82,7 +82,7 @@ Determine whether the current element is a hidden element.
 Determine whether the current element is a button element.
 
 ```xml
-<button tal:condition="Ztal_Tales_Form.isButton:element" />
+<button tal:condition="Ztal\Tales\Form.isButton:element" />
 ```
 
 ***
@@ -92,7 +92,7 @@ Determine whether the current element is a button element.
 Determine whether the current element is an image captcha
 
 ```xml
-<span tal:condition="Ztal_Tales_Form.isImageCaptcha:element" />
+<span tal:condition="Ztal\Tales\Form.isImageCaptcha:element" />
 ```
 
 ***
@@ -102,7 +102,7 @@ Determine whether the current element is an image captcha
 Determine whether the current element is an non-image captcha
 
 ```xml
-<span tal:condition="Ztal_Tales_Form.isCaptcha:element" />
+<span tal:condition="Ztal\Tales\Form.isCaptcha:element" />
 ```
 
 ***
@@ -112,7 +112,7 @@ Determine whether the current element is an non-image captcha
 Determine whether the current option in a multiCheckbox should be checked.
 
 ```xml
-<tal:block tal:define="checked Ztal_Tales_Form.isChecked:element,currentOption" />
+<tal:block tal:define="checked Ztal\Tales\Form.isChecked:element,currentOption" />
 ```
 
 ***
@@ -122,7 +122,7 @@ Determine whether the current option in a multiCheckbox should be checked.
 Determine whether the current element is disabled.
 
 ```xml
-<tal:block tal:attributes="disabled Ztal_Tales_Form.isDisabled:element" />
+<tal:block tal:attributes="disabled Ztal\Tales\Form.isDisabled:element" />
 ```
 
 ***
@@ -132,7 +132,7 @@ Determine whether the current element is disabled.
 Determine whether the current element is an input element.
 
 ```xml
-<input tal:condition="Ztal_Tales_Form.isInput:element" />
+<input tal:condition="Ztal\Tales\Form.isInput:element" />
 ```
 
 ***
@@ -142,7 +142,7 @@ Determine whether the current element is an input element.
 Determine whether the current element is a multiCheckbox element.
 
 ```xml
-<input tal:condition="Ztal_Tales_Form.isMultiCheckbox:element" />
+<input tal:condition="Ztal\Tales\Form.isMultiCheckbox:element" />
 ```
 
 ***
@@ -152,7 +152,7 @@ Determine whether the current element is a multiCheckbox element.
 Determine whether the current element is a radio element.
 
 ```xml
-<input tal:condition="Ztal_Tales_Form.isRadio:element" />
+<input tal:condition="Ztal\Tales\Form.isRadio:element" />
 ```
 
 ***
@@ -162,7 +162,7 @@ Determine whether the current element is a radio element.
 Determine whether the current element is a checkbox element.
 
 ```xml
-<input tal:condition="Ztal_Tales_Form.isCheckbox:element" />
+<input tal:condition="Ztal\Tales\Form.isCheckbox:element" />
 ```
 
 ***
@@ -172,7 +172,7 @@ Determine whether the current element is a checkbox element.
 Determine whether the current element is a select element.
 
 ```xml
-<input tal:condition="Ztal_Tales_Form.isSelect:element" />
+<input tal:condition="Ztal\Tales\Form.isSelect:element" />
 ```
 
 ***
@@ -182,7 +182,7 @@ Determine whether the current element is a select element.
 Determine whether the current element is a multiSelect element.
 
 ```xml
-<input tal:condition="Ztal_Tales_Form.isMultiSelect:element" />
+<input tal:condition="Ztal\Tales\Form.isMultiSelect:element" />
 ```
 
 ***
@@ -192,7 +192,7 @@ Determine whether the current element is a multiSelect element.
 Determine whether the current element is a textarea element.
 
 ```xml
-<textarea tal:condition="Ztal_Tales_Form.isTextarea:element" />
+<textarea tal:condition="Ztal\Tales\Form.isTextarea:element" />
 ```
 
 ***
@@ -202,7 +202,7 @@ Determine whether the current element is a textarea element.
 Determine whether to show the label before the element.
 
 ```xml
-<label tal:condition="Ztal_Tales_Form.showLabelBefore:element" />
+<label tal:condition="Ztal\Tales\Form.showLabelBefore:element" />
 ```
 
 ***
@@ -212,7 +212,7 @@ Determine whether to show the label before the element.
 Determine whether to show the label after the element.
 
 ```xml
-<label tal:condition="Ztal_Tales_Form.showLabelAfter:element" />
+<label tal:condition="Ztal\Tales\Form.showLabelAfter:element" />
 ```
 
 ***
@@ -222,7 +222,7 @@ Determine whether to show the label after the element.
 Fetch content for a possible slot of the supplied name (that does not need to exist)
 
 ```xml
-<tal:block tal:define="slotContent Ztal_Tales_Form.getSlotContent:slotName" />
+<tal:block tal:define="slotContent Ztal\Tales\Form.getSlotContent:slotName" />
 ```
 
 ***
