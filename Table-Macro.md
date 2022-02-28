@@ -1,6 +1,6 @@
 ## The Ztal Table Macro
 
-The Table macro is used to render a Ztal_Table_Abstract subclass as a table within a template. All examples here assume you have already subclasses Ztal_Table_Abstract, created an instance of the subclass in an Action and handed the instance to the view.
+The Table macro is used to render a Ztal\Table\Abstract subclass as a table within a template. All examples here assume you have already subclasses Ztal\Table\Abstract, created an instance of the subclass in an Action and handed the instance to the view.
 
 ## Basic usage
 
@@ -79,13 +79,13 @@ Parameters are available to control where the page controls display and whether 
 
 Often the majority of the columns in a table just need to display static content while one or two will require more complex formatting, links etc. In this case, the best approach is to define a replacement cell macro for each cell needing one - leaving the rest to be rendered by the default macro.
 
-Specifying which cells use which custom macro is done through the `cellMacroNames` define. This expects a key/value pair array where each key is the column nameKey and each value is the full relative path to the macro to use for the cell. While it is possible to pass the key/value array in from the controller this is just messy and breaks the MVC boundaries so the best approach is to build the array using json and the `Ztal_Tales_Generic.fromJsonString` tale:
+Specifying which cells use which custom macro is done through the `cellMacroNames` define. This expects a key/value pair array where each key is the column nameKey and each value is the full relative path to the macro to use for the cell. While it is possible to pass the key/value array in from the controller this is just messy and breaks the MVC boundaries so the best approach is to build the array using json and the `Ztal\Tales\Generic.fromJsonString` tale:
 
 ```xml
 <tal:block
   tal:condition="exists:table"
   tal:define="
-    cellMacroNames Ztal_Tales_Generic.fromJsonString:{
+    cellMacroNames Ztal\Tales\Generic.fromJsonString:{
       'accountNumberColumn':'accountNameMacro',
       'valueCol':'some/other/file.xhtml/valueMacro'
     }
