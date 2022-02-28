@@ -31,7 +31,7 @@ protected function _initZtal()
 	Zend_Loader_Autoloader::getInstance()->registerNamespace('Ztal');
 	
 	//register the Ztal plugin
-	$plugin = new Ztal_Controller_Plugin_Ztal($this->getOption('ztal'));
+	$plugin = new Ztal\Controller\Plugin\Ztal($this->getOption('ztal'));
 	Zend_Controller_Front::getInstance()->registerPlugin($plugin);
 }
 ?>
@@ -83,7 +83,7 @@ Within a tal:block node used to setup the XML namespaces you will see the basic 
 
 ## Views, Controllers and Forms
 
-Ztal views work exactly the same as Zend views: they are found in the same place and you assign variables to them in the same way. Taking a look at the IndexController in the modules/default/controllers directory the `indexAction()` function should be easily recognisable to anyone who has used Zend Controllers and Zend Forms. The view template associated with the indexAction is in the usual place in the views/scripts/index/ directory of the module – the only difference being the xhtml extension. This action and associated view template give a brief example of how to setup and assign a Ztal_Form and how to set the view page title. The Ztal_Form instance can be found in the application/forms directory and, other than being a child of Ztal_Form instead of Zend_Form it should be easily recognisable. Note, however, that no styling or other rendering-specific details are configured in the Form as this is not the place to do so in a true MVC application.
+Ztal views work exactly the same as Zend views: they are found in the same place and you assign variables to them in the same way. Taking a look at the IndexController in the modules/default/controllers directory the `indexAction()` function should be easily recognisable to anyone who has used Zend Controllers and Zend Forms. The view template associated with the indexAction is in the usual place in the views/scripts/index/ directory of the module – the only difference being the xhtml extension. This action and associated view template give a brief example of how to setup and assign a Ztal\Form and how to set the view page title. The Ztal\Form instance can be found in the application/forms directory and, other than being a child of Ztal\Form instead of Zend_Form it should be easily recognisable. Note, however, that no styling or other rendering-specific details are configured in the Form as this is not the place to do so in a true MVC application.
 
 The view template should look something like this:
 
