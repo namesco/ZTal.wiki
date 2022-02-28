@@ -2,7 +2,7 @@
 
 The translation tales support working with translations - including providing support for plurals and translating arrays of content.
 
-All the translation tales are used in the form `Ztal_Tales_Translation.` followed by the name of the tale - see the examples for more info.
+All the translation tales are used in the form `Ztal\Tales\Translation.` followed by the name of the tale - see the examples for more info.
 
 ***
 
