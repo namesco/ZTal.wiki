@@ -1,12 +1,12 @@
 ## Ztal Table Row
 
-Ztal_Table_Row instances represent the current row as it is being rendered. One instance of the class is re-used for all rows of the table and the instance is almost exclusively used by the Table macro and any custom cell / row replacement macros you may write. Please see the [Table macro](table-macro) documentation for more details.
+Ztal\Table\Row instances represent the current row as it is being rendered. One instance of the class is re-used for all rows of the table and the instance is almost exclusively used by the Table macro and any custom cell / row replacement macros you may write. Please see the [Table macro](table-macro) documentation for more details.
 
 ***
 
 ### __construct (&array, &array) : void
 
-The constructor. The two parameters are references to a Ztal_Table_Abstract subclass's column array and key index.
+The constructor. The two parameters are references to a Ztal\Table\Abstract subclass's column array and key index.
 
 ***
 
