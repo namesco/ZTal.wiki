@@ -11,7 +11,7 @@ All the translation tales are used in the form `Ztal\Tales\Translation.` followe
 Provide different translation keys depending on a numeric quantity
 
 ```xml
-<span i18n:translate="Ztal_Tales_Translation.plural:singularKey,pluralKey,countVariable" />
+<span i18n:translate="Ztal\Tales\Translation.plural:singularKey,pluralKey,countVariable" />
 ```
 
 You can provide additional translation keys and the last parameter will always be interpreted as the count. However, most languages only support a singular and a plural key. Check out the gettext and Zend_Translate documentation for more details on plurals.
@@ -29,7 +29,7 @@ Some languages such as Polish have multiple plurals while other, such as french,
 ### translateArrayValues
 
 ```xml
-<span tal:define="translatedArray Ztal_Tales_Translation.translateArrayValues:originalArray" />
+<span tal:define="translatedArray Ztal\Tales\Translation.translateArrayValues:originalArray" />
 ```
 
 Use each of the values in the supplied array as a translation key and return an array with each key translated.
