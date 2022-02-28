@@ -18,9 +18,9 @@ Override this method in concrete subclasses in order to setup the table as neede
 
 ***
 
-### appendColumn (Ztal_Table_Column_Abstract) : void
+### appendColumn (Ztal\Table\Column\Abstract) : void
 
-Append an instance of a Ztal_Table_Column_Abstract subclass to the table being defined.
+Append an instance of a Ztal\Table\Column\Abstract subclass to the table being defined.
 
 Usually called within the `_init` method of the subclass but may be called from anywhere to append additional columns.
 
@@ -36,7 +36,7 @@ array(
  0 => array(
   'key' => 'firstColumnKeyName',
   'sortable' => true,
-  'sortDirection' => Ztal_Table_Column_Abstract::DIRECTION_ASCENDING,
+  'sortDirection' => Ztal\Table\Column\Abstract::DIRECTION_ASCENDING,
  ),
  1 => array(
   'key' => 'secondColumnKeyName',
@@ -64,7 +64,7 @@ This method should not be confused with the `columnCount` method which returns t
 
 ***
 
-### current () : Ztal_Table_Row
+### current () : Ztal\Table\Row
 
 Provides support for the Iterator Interface. Returns the internal Row class instance configured for the current row.
 
@@ -132,13 +132,13 @@ Sets the column with the supplied key name as the current sort column for the ta
 
 ***
 
-### getPaginator () : Ztal_Table_Paginator|null
+### getPaginator () : Ztal\Table\Paginator|null
 
 Return the current table paginator instance or null if pagination is not setup.
 
 ***
 
-### setPaginator(Ztal_Table_Paginator) : void
+### setPaginator(Ztal\Table\Paginator) : void
 
 Set the paginator instance to be used by the table.
 
@@ -156,6 +156,6 @@ Set the data source used to provide the data for the table.
 
 The first parameter (the actual data source) must either be an array or an object that supports both the Countable and Array Access interfaces. Throws an exception if the data source is not supported.
 
-The second parameter is a flag that specifies whether the data source has already been sliced for pagination. If the data source is an object, pagination is configured and this flag is false (the default) then the data source is expected to support a `slice` method. See the (Ztal_Table_Paginator)[table-paginator] documentation for more details.
+The second parameter is a flag that specifies whether the data source has already been sliced for pagination. If the data source is an object, pagination is configured and this flag is false (the default) then the data source is expected to support a `slice` method. See the (Ztal\Table\Paginator)[table-paginator] documentation for more details.
 
 Please note that the data source is **NOT** cloned and **MAY** be modified (e.g. during pagination).
