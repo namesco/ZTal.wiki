@@ -1,6 +1,6 @@
 ## Date Tales
 
-Date Tales provide basic date related template functionality. Currently they provide current date comparisons. This allows for template elements that for example, activate after, before or between specified dates.
+Date Tales provide basic date related template functionality. Right now they only provide current date comparisons. These allow for template elements that activate after, before or between specified dates.
 
 All the generic tales are used in the form `Ztal\Tales\Date.` followed by the name of the tale - see the examples for more info.
 
